@@ -1,0 +1,12 @@
+{
+  "users": {
+    "columns": {
+      "id": "INT",
+      "name": "TEXT"
+    },
+    "primary_key": "id",
+    "unique_keys": [
+      "name"
+    ]
+  }
+}
